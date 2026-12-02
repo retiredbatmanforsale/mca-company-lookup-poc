@@ -24,7 +24,7 @@ This is a periodic snapshot of the MCA register, not a real-time feed. Directors
 1. Sign up at [data.gov.in](https://data.gov.in), then go to **My Account > Generate API key**.
 2. Clone this repo and create your `.env`:
    ```bash
-   git clone <this-repo-url> && cd mca-poc
+   git clone https://github.com/retiredbatmanforsale/mca-company-lookup-poc.git && cd mca-company-lookup-poc
    cp .env.example .env
    # edit .env and set DATA_GOV_IN_API_KEY=<your key>
    ```
